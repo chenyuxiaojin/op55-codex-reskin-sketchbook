@@ -21,3 +21,9 @@ node render.mjs --serve    # 浏览器预览
 ## 素材与许可
 - 字体:霞鹜文楷 LXGW WenKai(npm `lxgw-wenkai-webfont`),SIL Open Font License 1.1,见 `fonts/LXGW-WenKai-OFL.txt`。
 - 其余画面(纸纹、颗粒、插画)全部由代码生成,无外部图片与音乐。
+
+## 许可
+
+[PolyForm Noncommercial 1.0.0](LICENSE)。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
+
+以上只管作者写的代码。字幕文字、原音和字体不在此列，各自保留原有权利。
